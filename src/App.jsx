@@ -1,13 +1,15 @@
 import React from "react";
+import './App.css';
 
-import Home from "./beginner-Project/Home";
+
 import Navbar from "./beginner-Project/Navbar";
+import Home from "./beginner-Project/Home";
 
 
 const App = () => {
     return <div>
-        <Home />
         <Navbar />
+         <Home />
         
     </div>
 };

@@ -1,6 +1,6 @@
 import React from 'react'
 
-import logo from "../assets/hero.png";
+import logo from "../images/KFC-LOGO.jpg";
 export const Navbar = () => {
   return (
     <div className = "navbar">
@@ -11,7 +11,7 @@ export const Navbar = () => {
         <li>Location</li>
         <li>Contact</li>
       </ul>
-      <button classname="btn1">LOGIN</button>
+      <button className="btn1">LOGIN</button>
     </div>
   )
 }
