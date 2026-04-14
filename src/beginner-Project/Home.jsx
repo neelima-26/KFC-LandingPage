@@ -4,6 +4,7 @@ import zomato from "../images/zomato.png";
 import kfc from "../images/kfc.png";
 
 const Home = () => {
+  
   return (
     <div className="home">
       <div className="left">
